@@ -1,5 +1,3 @@
-# Módulo 01
-
 ## Historia e futuro do C#
 
 No vídeo é falado como surgiu a linguagem C# e por que ela foi criada e como ela é mantida hoje em dia e também sobre onde ela pode ser utilizada, por exemplo, em aplicações para Windows, Linux, Mac e consoles como Playstation ou Smartwatches tipo os da Samsung.
