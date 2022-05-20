@@ -4,15 +4,11 @@ No vídeo é falado como surgiu a linguagem C# e por que ela foi criada e como e
 
 - https://www.alura.com.br/artigos/historia-e-futuro-do-c
 
-`Tempo de Reprodução: 7:50min`
-
 ## Maquinas Virtuais
 
 Durante a aula foi dado um  breve resumo sobre maquinas virtuais e encontrei um artigo da IBM super completo com vários tópicos e informações gerais sobre o uso, funcionamento, funcionalidades e tipos de MV.
 
 - https://www.ibm.com/br-pt/cloud/learn/virtual-machines
-
-`Tempo de Leitura: 30min`
 
 ## Compiladores
 
@@ -20,15 +16,11 @@ Alguns dos tópicos abordados no artigo são o que é um interpretador, compilad
 
 - https://blog.geekhunter.com.br/metodos-de-traducao-compiladores-ou-interpretadores/
 
-`Tempo de Leitura: 15min`
-
 ## .Net Framework(biblioteca)
 
 *.NET Framework , uma plataforma criada pela Microsoft com o objetivo de termos um único ambiente para desenvolvimento e execução de sistemas e aplicações.*
 
 - https://www.alura.com.br/artigos/o-que-e-net
-
-`Tempo de Leitura: 8min`
 
 *Qualquer aplicação escrita em uma linguagem .NET (aquelas que são compiladas para MSIL) podem usar o .NET Framework.*
 
@@ -40,6 +32,4 @@ Alguns dos tópicos abordados no artigo são o que é um interpretador, compilad
 
 - https://celsokitamura.com.br/common-language-runtime-clr/
 
-`Tempo de Leitura: 8min`
 ________
-*OBS: Gosto de estudar anotando os tópicos que achei relevantes na aula e depois ir procurando artigos sobre cada um pra tentar aprender algo novo ou reforça algum conhecimento mesmo que eu já entenda sobre o tema.*
