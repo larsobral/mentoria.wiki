@@ -39,5 +39,14 @@ static void Main(string[] args){
 }
 ```
 
+## Escopo
+uma variável definida em um bloco de código só é acessível (ou, em vez disso, visível) dentro desse bloco de código. A variável não é acessível fora do bloco de código no qual está definida.
+
+- Quando você define uma variável dentro de um bloco de código, a visibilidade dela é local para esse bloco de código e inacessível fora desse bloco de código.
+- Para tornar uma variável visível dentro e fora de um bloco de código, você deve definir a variável fora do bloco de código.
+- Não se esqueça de inicializar nenhuma variável cujo valor seja definido em um bloco de código, assim como uma instrução if.
+
+_________
+- https://docs.microsoft.com/pt-br/learn/modules/csharp-code-blocks/2-exercise-variable-scope
 - http://eitas.com.br/tutorial/3/102
 - https://docente.ifrn.edu.br/robinsonalves/disciplinas/programacao-estruturada-e-orientada-a-objetos/Aula-071%20-%20Funcoes%20e%20Procedimentos.pdf
