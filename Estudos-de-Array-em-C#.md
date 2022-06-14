@@ -1,14 +1,10 @@
-Array em C# aceita apenas um unico tipo, não da pra misturar os tipos igual em javascript onde é 
-possivel colocar em um array string junto com um number ou um booleano.
+Array em C# aceita itens apenas de um único tipo, não da pra misturar os tipos igual em javascript onde é possível colocar em um array string junto com um number ou um booleano.
 
-## Arquitetura
+## Notação
 
-Exemplo array de string com a quantidade de 
-elementos definidos.
+Exemplo array de string com a quantidade de elementos definidos.
 
-- o index sempre começa no zero.
-- matriz
-- lista
+- O index sempre começa no zero.
 
 ```
 string[] linguagens = news string[3];
@@ -16,29 +12,30 @@ linguagens[0] = "C#"
 linguagens[1] = "Javascript"
 linguagens[2] = "Python"
 ```
-Para exibir um dos valores do array é necessario
-informar o index em qual ele se encontra:
+Para exibir um dos valores do array é necessário informar o index em qual ele se encontra:
 
 ```
 Console.WriteLine("Item: " + linguagens[2]);
 ```
 
-Para exibir todos os itens do array é necessario
-fazer um loop passando por todos.
+Para exibir todos os itens do array é necessário fazer um loop passando por todos.
 
 ## Outra forma de fazer um array
 
-Qual é a real diferença entre esses estilos de array?
+Qual é a real diferença entre essas formas de fazer um array?
 
+```
 string[] movies = {"lord", "adega", "lança"};
 
 for (int i = 0; i < movies.Length; i++)
 {
 	Console.WriteLine(movies[i]);
 }
+``` 
 
-## Exercicio de organização em ordem alfabetica
+## Exercício de organização em ordem alfabética
 
+```
 string[] movies = new string[4];
 
 Console.WriteLine("Digite o nome de 4 filmes");
@@ -58,14 +55,15 @@ for(int i = 0; movies.Length; i++)
 }
 
 Console.ReadKay();
+```
 
 ## Não sei quantos itens vou adicionar no array, e agora?
-Caso por exemplo voce precise fazer uma lista de compras 
-onde não é possviel saber exatamente a quantidade de itens então uma solução é usar listas.
+
+Caso por exemplo você precise fazer uma lista de compras onde não é possível saber exatamente a quantidade de itens então uma solução é usar listas.
 
 ### List
 
-`Arquitetura`
+`Notação`
 ```
 List<string> shoppingList = new List<string>();
 shoppingList.Add("dreams");
