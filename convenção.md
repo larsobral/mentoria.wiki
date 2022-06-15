@@ -1,1 +1,0 @@
-- https://docs.microsoft.com/pt-br/dotnet/csharp/fundamentals/coding-style/coding-conventions
