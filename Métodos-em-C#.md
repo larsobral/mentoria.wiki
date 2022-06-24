@@ -42,3 +42,5 @@ A sintaxe utilizada pelo C# para definir uma propriedade, que facilita a criaç�
 As propriedades autoimplementadas podem ajudar na legibilidade do código.
 
 - https://docs.microsoft.com/pt-br/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers
+
+[...]
