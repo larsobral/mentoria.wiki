@@ -36,4 +36,9 @@ public string Nome
 
 **protected internal:** é proveniente união dos modificadores protected e internal.
 
+Restringimos a visibilidade de campos de uma classe para que não sejam acessados de outros pontos do código;
+Criamos métodos públicos para manipulação de campos privados, aplicando uma boa prática e implementando o conceito de encapsulamento de campos de uma classe;
+A sintaxe utilizada pelo C# para definir uma propriedade, que facilita a criação de operações para leitura e escrita de informação em um objeto;
+As propriedades autoimplementadas podem ajudar na legibilidade do código.
+
 - https://docs.microsoft.com/pt-br/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers
