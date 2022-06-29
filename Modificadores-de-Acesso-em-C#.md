@@ -8,7 +8,7 @@
 | protected internal | O acesso é limitado ao conjunto corrente ou tiposderivados da classe recipiente. |
 | private            | O acesso é limitado à classe que a variável está.                                |
 
-## No C# os modificadores de acesso mais utilizados são:
+### Os mais utilizados são:
 
 **public:** acessível de qualquer ponto do código, ou seja não impõe restrições;
 
@@ -32,12 +32,6 @@ As propriedades autoimplementadas podem ajudar na legibilidade do código.
 ## Nomenclaturas em .Net para cada situações
 
 - https://www.devmedia.com.br/nomenclaturas-em-net/16961
-
-
-
-## O que é uma expressão lambda?
-https://imasters.com.br/desenvolvimento/c-expressoes-lambda-revisitado#:~:text=Uma%20express%C3%A3o%20Lambda%20%C3%A9%20uma,valor%20de%20chamadas%20de%20fun%C3%A7%C3%A3o.
-
 
 ## tipo anulável 
 
