@@ -10,7 +10,7 @@ __________________
 1. [Estudos de Array em C#](https://github.com/larissavilelasobral/mentoria/wiki/Estudos-de-Array-em-C%23)
 __________________
 1. [Modificadores de Acesso em C#](https://github.com/larissavilelasobral/mentoria/wiki/Modificadores-de-Acesso-em-C%23)
-1. [Estudo de Classes em C#](https://github.com/larissavilelasobral/mentoria/wiki/Classe-em-C%23)
+1. [Estudo de Classes em C#](https://github.com/larissavilelasobral/mentoria/wiki/Estudo-de-Classes-em-C%23)
 1. [Métodos em C#](https://github.com/larissavilelasobral/mentoria/wiki/M%C3%A9todos-em-C%23)
 1. [Construtor em C#](https://github.com/larissavilelasobral/mentoria/wiki/Estudo-Construtor-em-C%23)
 
