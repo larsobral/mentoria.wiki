@@ -13,27 +13,6 @@
 
 Fonte: https://www.devmedia.com.br/introducao-a-variaveis-e-constantes-no-csharp/29629
 
-## Constantes
-
-Em algumas situações trabalhamos com algum valor que não precisa ser alterado. Por exemplo uma medida que é padrão. Em casos como esses, utilizamos constantes, que tem características semelhantes a uma variável, mas que tem de receber um valor em sua declaração que não será alterado.
-
-```
-const double medida = 10.5;
-```
-
-## Quando usar o tipo Decimal?
-
-O mais indicado é decimal, segundo o próprio MSDN:
-`Comparado aos tipos de ponto flutuante, o tipo decimal tem mais precisão e um intervalo pequeno, o que torna apropriado para cálculos financeiros e monetários.`
-
-Ele tem precisão de 28-29 dígitos, o bastante para não afetar os centavos com cálculos.
-O double tem 15-16, e o float somente 7 dígitos de precisão.
-A observação é que se não for feito cálculos precisos no sistema, poderia ser usado float já que ele ocupa somente 32-bits (contra 128 do decimal). Mas na prática isso não representa um problema a não ser que você irá ter um grande array de decimais, por exemplo.
-
-Nesse caso, você deve determinar se importa mais uma boa prática de uso de espaço ou a consistência de todas as variáveis monetárias estarem tipadas como decimal em seu código (boa prática de programação).
-
-Fonte: https://pt.stackoverflow.com/questions/11340/que-tipo-de-dados-double-float-ou-decimal-eu-deveria-usar-para-representar-mo
-
 ## Métodos em C #
 
 https://docs.microsoft.com/pt-br/dotnet/csharp/methods
