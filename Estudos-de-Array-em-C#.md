@@ -56,6 +56,25 @@ for(int i = 0; movies.Length; i++)
 
 Console.ReadKay();
 ```
+## Declaração de arrays
+
+```
+tipo[] nomeDoArray = new tipo[tamanho_do_array];
+```
+
+Inserção de dados no array:
+
+```
+int[] array1 = new int[5] { 1, 3, 7, 12, 8 };
+int[] array2 = { 1, 3, 2, 7, 6 };
+```
+No primeiro caso temos uma declaração explícita de um array que conterá cinco números inteiros. Aqui, se passarmos menos ou mais de cinco números entre as chaves haverá um erro de compilação, uma vez que sabemos que o array tem cinco posições.
+
+No segundo caso, a declaração da quantidade de elementos no array é implícita e depende de quantos itens temos entre as chaves. Nesse exemplo passamos cinco números; assim, array2 possui cinco posições e não há possibilidade de erro de compilação.
+
+*Outra forma de inserirmos os dados no array é acessando o item através de seu índice. Por exemplo, podemos fazer uma declaração simples e então iterarmos sobre todos os índices do array, adicionando os valores específicos para cada um deles.*
+
+Fonte: https://www.devmedia.com.br/csharp-trabalhando-com-arrays/38596#declaracao
 
 ## Não sei quantos itens vou adicionar no array, e agora?
 
