@@ -5,7 +5,7 @@
 1. [Compiladores e CLR em C#](https://github.com/larissavilelasobral/mentoria/wiki/Compiladores-e-CLR-em-C%23)
 __________________
 1. [Declaração e Atribuição de Variáveis](https://github.com/larissavilelasobral/mentoria/wiki/Declara%C3%A7%C3%A3o-e-Atribui%C3%A7%C3%A3o-de-Vari%C3%A1veis)
-1. [Utilização de Namespace em C#](https://github.com/larissavilelasobral/mentoria/wiki/Namespace-em-C%23)
+1. [Utilização de Namespace em C#](https://github.com/larissavilelasobral/mentoria/wiki/Utiliza%C3%A7%C3%A3o-de-Namespace-em-C%23)
 1. [For, Foreach, While e Do While em C#](https://github.com/larissavilelasobral/mentoria/wiki/For,-Foreach,-While-e-Do-While-em-C%23)
 1. [Estudos de Array em C#](https://github.com/larissavilelasobral/mentoria/wiki/Estudos-de-Array-em-C%23)
 __________________
