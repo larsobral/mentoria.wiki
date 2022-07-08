@@ -37,3 +37,6 @@ Se uma classe derivada representa a classe final na hierarquia de herança e nã
 * http://www.linhadecodigo.com.br/artigo/2622/sobrecarga-heranca-polimorfismo-e-excecao-em-csharp.aspx
 * https://www.devmedia.com.br/heranca-em-net/23605
 * https://www.macoratti.net/18/06/c_tiphera1.htm#:~:text=A%20linguagem%20C%23%20n%C3%A3o%20suporta,ou%20mais%20de%20uma%20interface.
+
+
+- http://gabsferreira.com/construtores-sao-herdados-no-csharp/
